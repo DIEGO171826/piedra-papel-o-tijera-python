@@ -1,0 +1,19 @@
+{
+    "fecha": "08/06/2026 08:59:22",
+    "partidas": [
+        {
+            "ronda": 1,
+            "nombre_jugador": "elprofe",
+            "jugada_jugador": "Piedra",
+            "jugada_cpu": "Piedra",
+            "ganador": "Empate"
+        },
+        {
+            "ronda": 2,
+            "nombre_jugador": "elprofe",
+            "jugada_jugador": "Tijera",
+            "jugada_cpu": "Tijera",
+            "ganador": "Empate"
+        }
+    ]
+}
